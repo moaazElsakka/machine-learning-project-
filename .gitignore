@@ -1,2 +1,6 @@
 *.csv
-*.jpg
+**/data/*
+!**/data/.gitkeep
+
+Fruites-360/*
+!Fruites-360/.gitkeep

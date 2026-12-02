@@ -1,0 +1,8 @@
+Cluster 0 -> Cucumber 6
+Cluster 1 -> Orange 1
+Cluster 2 -> Blueberry 1
+Cluster 3 -> Apple Red 1
+Cluster 4 -> Banana 1
+Silhouette Score: 0.6976693272590637
+Adjusted Rand Index: 1.0
+Normalized Mutual Information: 1.0
